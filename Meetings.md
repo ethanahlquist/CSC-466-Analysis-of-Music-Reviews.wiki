@@ -1,6 +1,7 @@
 
 ## Week 5:
 
+**Scrum master:** Ethan Ahlquist
 ### Goals
 
 * We have gotten past the hurdle of processing part of our data set (i.e. the pitchfork reviews)
